@@ -3,157 +3,186 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Muhammad Ahmed — AI Engineer</title>
-  <meta name="description" content="AI Engineer specialising in agentic systems, computer vision, and multimodal LLMs. Published researcher. IEEE Global Top 5 Finalist." />
+  <title>Muhammad Ahmed: Agentic AI Engineer</title>
+  <meta name="description" content="Agentic AI Engineer building voice AI agents, computer vision systems, and multimodal LLM products. Published researcher. IEEE YESIST12 Global Top 5." />
+  <meta name="theme-color" content="#FBF7F1" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* Warm, light palette. Text pairs meet WCAG AA (>= 4.5:1) on the cream page and white cards. */
     :root {
-      --navy:  #0A0F1E;
-      --navy2: #111827;
-      --navy3: #1A2235;
-      --teal:  #00D4AA;
-      --teal2: #00B891;
-      --teal-dim: rgba(0,212,170,0.1);
-      --white: #F0EDE6;
-      --slate: #8892A4;
-      --slate2:#B8C0CC;
-      --border:rgba(255,255,255,0.07);
+      --bg:        #FBF7F1;  /* cream page */
+      --bg-2:      #F5EEE4;  /* alternate section band */
+      --card:      #FFFFFF;
+      --ink:       #2B211B;  /* headings & body */
+      --ink-2:     #4A3D33;  /* secondary body */
+      --muted:     #6F6255;  /* captions */
+      --accent:    #B0442A;  /* terracotta: links, eyebrows, numbers */
+      --accent-2:  #93391F;  /* hover */
+      --accent-bg: #F8E7DE;  /* soft terracotta tint */
+      --amber:     #8C5B0E;  /* secondary accent text */
+      --amber-bg:  #F7EBD3;
+      --border:    #E8DDCD;
+      --shadow:    0 1px 2px rgba(43,33,27,.04), 0 6px 20px rgba(43,33,27,.06);
     }
+
     html { scroll-behavior: smooth; }
-    body { background:var(--navy); color:var(--white); font-family:'Inter',sans-serif; font-size:16px; line-height:1.6; overflow-x:hidden; }
-    ::-webkit-scrollbar { width:4px; }
-    ::-webkit-scrollbar-track { background:var(--navy); }
-    ::-webkit-scrollbar-thumb { background:var(--teal); border-radius:2px; }
+    body { background: var(--bg); color: var(--ink); font-family: 'Inter', system-ui, sans-serif; font-size: 16px; line-height: 1.65; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    ::selection { background: var(--amber-bg); color: var(--ink); }
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 
     /* NAV */
-    nav { position:fixed; top:0; left:0; right:0; z-index:100; display:flex; justify-content:space-between; align-items:center; padding:1rem 2rem; background:rgba(10,15,30,0.88); backdrop-filter:blur(14px); border-bottom:1px solid var(--border); }
-    .nav-logo { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:1.1rem; color:var(--teal); letter-spacing:-0.02em; }
-    .nav-links { display:flex; gap:2rem; list-style:none; }
-    .nav-links a { color:var(--slate2); text-decoration:none; font-size:0.875rem; font-weight:500; transition:color 0.2s; }
-    .nav-links a:hover { color:var(--teal); }
-    .btn-primary { display:inline-flex; align-items:center; gap:8px; padding:0.75rem 1.75rem; background:var(--teal); color:var(--navy); font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:0.9rem; border:none; border-radius:6px; text-decoration:none; cursor:pointer; transition:background 0.2s, transform 0.15s; }
-    .btn-primary:hover { background:var(--teal2); transform:translateY(-1px); }
-    .btn-outline { display:inline-flex; align-items:center; gap:8px; padding:0.75rem 1.75rem; background:transparent; color:var(--white); font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:0.9rem; border:1px solid var(--border); border-radius:6px; text-decoration:none; cursor:pointer; transition:border-color 0.2s, color 0.2s, transform 0.15s; }
-    .btn-outline:hover { border-color:var(--teal); color:var(--teal); transform:translateY(-1px); }
+    nav { position: fixed; inset: 0 0 auto 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; padding: 0.9rem 2rem; background: rgba(251,247,241,0.88); backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
+    .nav-logo { font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.25rem; color: var(--accent); letter-spacing: -0.01em; text-decoration: none; }
+    .nav-links { display: flex; gap: 1.75rem; list-style: none; }
+    .nav-links a { color: var(--ink-2); text-decoration: none; font-size: 0.875rem; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover { color: var(--accent); }
+
+    .btn-primary { display: inline-flex; align-items: center; gap: 8px; padding: 0.75rem 1.6rem; background: var(--accent); color: #fff; font-weight: 600; font-size: 0.9rem; border-radius: 999px; text-decoration: none; transition: background .2s, transform .15s; box-shadow: 0 6px 16px rgba(176,68,42,.18); }
+    .btn-primary:hover { background: var(--accent-2); transform: translateY(-1px); }
+    .btn-outline { display: inline-flex; align-items: center; gap: 8px; padding: 0.75rem 1.6rem; background: var(--card); color: var(--ink); font-weight: 600; font-size: 0.9rem; border: 1px solid var(--border); border-radius: 999px; text-decoration: none; transition: border-color .2s, color .2s, transform .15s; }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
 
     /* SECTIONS */
-    .section-wrap { padding:5rem 2rem; max-width:1100px; margin:0 auto; }
-    .section-eyebrow { font-family:'JetBrains Mono',monospace; font-size:0.75rem; color:var(--teal); letter-spacing:0.1em; text-transform:uppercase; margin-bottom:0.75rem; }
-    .section-title { font-family:'Space Grotesk',sans-serif; font-size:clamp(1.75rem,3vw,2.5rem); font-weight:700; letter-spacing:-0.02em; color:var(--white); margin-bottom:2.5rem; }
+    section { scroll-margin-top: 4.5rem; }
+    .band { background: var(--bg-2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .section-wrap { padding: 5rem 2rem; max-width: 1100px; margin: 0 auto; }
+    .section-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: var(--accent); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.6rem; }
+    .section-title { font-family: 'Fraunces', serif; font-size: clamp(1.9rem, 3.2vw, 2.6rem); font-weight: 600; letter-spacing: -0.015em; color: var(--ink); margin-bottom: 2.5rem; line-height: 1.15; }
 
     /* HERO */
-    #hero { min-height:100vh; display:flex; flex-direction:column; justify-content:center; padding-top:5rem; max-width:100%; position:relative; overflow:hidden; }
-    .hero-inner { max-width:1100px; margin:0 auto; padding:0 2rem; width:100%; }
-    .hero-glow { position:absolute; width:600px; height:600px; border-radius:50%; background:radial-gradient(circle,rgba(0,212,170,0.07) 0%,transparent 70%); top:10%; right:-100px; pointer-events:none; }
-    .hero-eyebrow { display:inline-flex; align-items:center; gap:8px; font-family:'JetBrains Mono',monospace; font-size:0.8rem; color:var(--teal); margin-bottom:1.5rem; letter-spacing:0.05em; }
-    .hero-eyebrow::before { content:''; display:inline-block; width:32px; height:1px; background:var(--teal); }
-    .hero-name { font-family:'Space Grotesk',sans-serif; font-size:clamp(2.8rem,6vw,5rem); font-weight:700; line-height:1.05; letter-spacing:-0.03em; margin-bottom:1rem; }
-    .hero-role { font-family:'Space Grotesk',sans-serif; font-size:clamp(1.4rem,3vw,2rem); font-weight:500; color:var(--slate); margin-bottom:1.25rem; min-height:2.5rem; }
-    .hero-role .typed { color:var(--teal); border-right:2px solid var(--teal); animation:blink 0.8s step-end infinite; }
-    @keyframes blink { 50% { border-color:transparent; } }
-    .hero-bio { max-width:560px; color:var(--slate2); font-size:1rem; line-height:1.75; margin-bottom:2rem; }
-    .hero-bio strong { color:var(--white); font-weight:500; }
-    .hero-ctas { display:flex; gap:1rem; flex-wrap:wrap; margin-bottom:3rem; }
-    .hero-stats { display:flex; gap:2.5rem; flex-wrap:wrap; padding-top:2rem; border-top:1px solid var(--border); }
-    .stat-num { font-family:'Space Grotesk',sans-serif; font-size:1.75rem; font-weight:700; color:var(--teal); line-height:1; }
-    .stat-label { font-size:0.78rem; color:var(--slate); margin-top:3px; letter-spacing:0.03em; }
+    #hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-top: 5rem; position: relative; overflow: hidden; }
+    .hero-inner { max-width: 1100px; margin: 0 auto; padding: 0 2rem; width: 100%; position: relative; }
+    .hero-glow { position: absolute; width: 640px; height: 640px; border-radius: 50%; background: radial-gradient(circle, rgba(233,169,79,.22) 0%, rgba(233,169,79,0) 68%); top: 4%; right: -160px; pointer-events: none; }
+    .hero-glow.two { width: 420px; height: 420px; background: radial-gradient(circle, rgba(176,68,42,.10) 0%, rgba(176,68,42,0) 70%); top: auto; bottom: 6%; left: -140px; right: auto; }
+    .hero-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 0.35rem 0.85rem; background: var(--card); border: 1px solid var(--border); border-radius: 999px; font-size: 0.8rem; font-weight: 500; color: var(--ink-2); margin-bottom: 1.5rem; }
+    .hero-eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: #2E7D4F; box-shadow: 0 0 0 3px rgba(46,125,79,.15); }
+    .hero-name { font-family: 'Fraunces', serif; font-size: clamp(3rem, 6.5vw, 5.4rem); font-weight: 700; line-height: 1.02; letter-spacing: -0.025em; margin-bottom: 1rem; }
+    .hero-role { font-size: clamp(1.25rem, 2.6vw, 1.75rem); font-weight: 500; color: var(--muted); margin-bottom: 1.25rem; min-height: 2.4rem; }
+    .hero-role .typed { color: var(--accent); border-right: 2px solid var(--accent); padding-right: 2px; animation: blink .8s step-end infinite; }
+    @keyframes blink { 50% { border-color: transparent; } }
+    .hero-bio { max-width: 600px; color: var(--ink-2); font-size: 1.05rem; line-height: 1.75; margin-bottom: 2rem; }
+    .hero-bio strong { color: var(--ink); font-weight: 600; }
+    .hero-ctas { display: flex; gap: 0.85rem; flex-wrap: wrap; margin-bottom: 3rem; }
+    .hero-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+    .stat-item { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.1rem 1.2rem; box-shadow: var(--shadow); }
+    .stat-num { font-family: 'Fraunces', serif; font-size: 1.85rem; font-weight: 700; color: var(--accent); line-height: 1.05; }
+    .stat-num small { font-family: 'Inter', sans-serif; font-size: 0.75rem; font-weight: 500; color: var(--muted); }
+    .stat-label { font-size: 0.8rem; color: var(--muted); margin-top: 6px; line-height: 1.45; }
 
     /* RECOGNITION */
-    #recognition { border-top:1px solid var(--border); }
-    .achieve-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem; }
-    .achieve-card { background:var(--navy2); border:1px solid var(--border); border-radius:10px; padding:1.5rem; display:flex; gap:1rem; align-items:flex-start; transition:border-color 0.2s; }
-    .achieve-card:hover { border-color:rgba(0,212,170,0.25); }
-    .achieve-icon { font-size:1.6rem; flex-shrink:0; }
-    .achieve-title { font-family:'Space Grotesk',sans-serif; font-size:0.95rem; font-weight:600; color:var(--white); margin-bottom:0.3rem; }
-    .achieve-desc { font-size:0.82rem; color:var(--slate2); line-height:1.55; }
+    .achieve-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+    .achieve-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.4rem; display: flex; gap: 1rem; align-items: flex-start; box-shadow: var(--shadow); transition: border-color .2s, transform .2s; }
+    .achieve-card:hover { border-color: #E2C9B5; transform: translateY(-2px); }
+    .achieve-icon { width: 44px; height: 44px; flex-shrink: 0; border-radius: 12px; background: var(--amber-bg); display: grid; place-items: center; font-size: 1.35rem; }
+    .achieve-title { font-weight: 600; font-size: 0.95rem; color: var(--ink); margin-bottom: 0.3rem; line-height: 1.35; }
+    .achieve-desc { font-size: 0.85rem; color: var(--ink-2); line-height: 1.55; }
 
     /* EXPERIENCE + SKILLS */
-    #experience { border-top:1px solid var(--border); }
-    .exp-skills-grid { display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:start; }
-    .exp-list { display:flex; flex-direction:column; }
-    .exp-item { padding:1.5rem 0; border-bottom:1px solid var(--border); }
-    .exp-item:last-child { border-bottom:none; }
-    .exp-header { display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:0.25rem; gap:1rem; }
-    .exp-role { font-family:'Space Grotesk',sans-serif; font-size:0.95rem; font-weight:600; color:var(--white); }
-    .exp-duration { font-family:'JetBrains Mono',monospace; font-size:0.72rem; color:var(--teal); white-space:nowrap; padding-top:3px; }
-    .exp-company { font-size:0.82rem; color:var(--slate2); margin-bottom:0.4rem; }
-    .exp-time { font-family:'JetBrains Mono',monospace; font-size:0.7rem; color:var(--slate); margin-bottom:0.5rem; }
-    .exp-desc { font-size:0.83rem; color:var(--slate2); line-height:1.65; }
-    .exp-dot { display:inline-block; width:6px; height:6px; border-radius:50%; background:var(--teal); margin-right:6px; vertical-align:middle; }
+    .exp-skills-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 4rem; align-items: start; }
+    .exp-list { position: relative; padding-left: 1.4rem; border-left: 2px solid var(--border); }
+    .exp-item { position: relative; padding: 0 0 2rem 0; }
+    .exp-item:last-child { padding-bottom: 0; }
+    .exp-item::before { content: ''; position: absolute; left: calc(-1.4rem - 7px); top: 0.45rem; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
+    .exp-header { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+    .exp-role { font-weight: 600; font-size: 1rem; color: var(--ink); }
+    .exp-duration { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--amber); white-space: nowrap; }
+    .exp-company { font-size: 0.88rem; color: var(--accent); font-weight: 500; margin: 0.1rem 0 0.45rem; }
+    .exp-desc { font-size: 0.88rem; color: var(--ink-2); line-height: 1.65; }
 
-    /* Skills side */
-    .skills-col { display:flex; flex-direction:column; gap:1.5rem; }
-    .skill-group-label { font-family:'JetBrains Mono',monospace; font-size:0.7rem; color:var(--teal); letter-spacing:0.08em; text-transform:uppercase; margin-bottom:0.5rem; }
-    .skill-tags { display:flex; flex-wrap:wrap; gap:7px; }
-    .skill-tag { padding:4px 11px; background:var(--teal-dim); color:var(--slate2); border:1px solid rgba(0,212,170,0.18); border-radius:4px; font-size:0.75rem; font-family:'JetBrains Mono',monospace; }
+    .skills-col { display: flex; flex-direction: column; gap: 1.4rem; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 1.6rem; box-shadow: var(--shadow); }
+    .skill-group-label { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--accent); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.55rem; }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .skill-tag { padding: 4px 11px; background: var(--bg); color: var(--ink-2); border: 1px solid var(--border); border-radius: 999px; font-size: 0.78rem; }
 
     /* PROJECTS */
-    #projects { border-top:1px solid var(--border); }
-    .projects-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:1.5rem; }
-    .project-card { background:var(--navy2); border:1px solid var(--border); border-radius:12px; padding:1.75rem; transition:border-color 0.2s, transform 0.2s; display:flex; flex-direction:column; }
-    .project-card:hover { border-color:rgba(0,212,170,0.3); transform:translateY(-3px); }
-    .project-card.featured { border-color:rgba(0,212,170,0.18); }
-    .project-top { display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:1rem; }
-    .project-icon { width:40px; height:40px; border-radius:8px; background:var(--teal-dim); display:flex; align-items:center; justify-content:center; font-size:1.2rem; }
-    .project-links { display:flex; gap:12px; }
-    .project-link { color:var(--slate); font-size:0.8rem; text-decoration:none; transition:color 0.2s; }
-    .project-link:hover { color:var(--teal); }
-    .project-name { font-family:'Space Grotesk',sans-serif; font-size:1.05rem; font-weight:600; color:var(--white); margin-bottom:0.6rem; }
-    .project-desc { color:var(--slate2); font-size:0.875rem; line-height:1.65; flex:1; margin-bottom:1.25rem; }
-    .project-tags { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:0.75rem; }
-    .project-tag { padding:3px 9px; background:var(--navy3); color:var(--slate); border:1px solid var(--border); border-radius:4px; font-size:0.7rem; font-family:'JetBrains Mono',monospace; }
-    .project-market { font-size:0.72rem; color:var(--teal); font-family:'JetBrains Mono',monospace; }
+    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 1.25rem; }
+    .project-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 1.6rem; display: flex; flex-direction: column; box-shadow: var(--shadow); transition: border-color .2s, transform .2s; }
+    .project-card:hover { border-color: #E2C9B5; transform: translateY(-3px); }
+    .project-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+    .project-icon { width: 44px; height: 44px; border-radius: 12px; background: var(--accent-bg); display: grid; place-items: center; font-size: 1.3rem; }
+    .project-badge { font-size: 0.7rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: #E3F1E8; color: #256B42; }
+    .project-badge.wip { background: var(--amber-bg); color: var(--amber); }
+    .project-name { font-family: 'Fraunces', serif; font-size: 1.2rem; font-weight: 600; color: var(--ink); margin-bottom: 0.55rem; line-height: 1.3; }
+    .project-desc { color: var(--ink-2); font-size: 0.88rem; line-height: 1.65; flex: 1; margin-bottom: 1.1rem; }
+    .project-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 0.8rem; }
+    .project-tag { padding: 3px 9px; background: var(--bg); color: var(--muted); border: 1px solid var(--border); border-radius: 6px; font-size: 0.72rem; font-family: 'JetBrains Mono', monospace; }
+    .project-market { font-size: 0.75rem; color: var(--amber); font-family: 'JetBrains Mono', monospace; }
 
     /* RESEARCH */
-    #research { border-top:1px solid var(--border); }
-    .paper-card { background:var(--navy2); border:1px solid var(--border); border-left:3px solid var(--teal); border-radius:8px; padding:1.75rem; }
-    .paper-venue { font-family:'JetBrains Mono',monospace; font-size:0.72rem; color:var(--teal); letter-spacing:0.06em; text-transform:uppercase; margin-bottom:0.6rem; }
-    .paper-title { font-family:'Space Grotesk',sans-serif; font-size:1.05rem; font-weight:600; color:var(--white); margin-bottom:0.5rem; line-height:1.4; }
-    .paper-authors { font-size:0.85rem; color:var(--slate2); margin-bottom:0.75rem; line-height:1.5; }
-    .paper-authors strong { color:var(--white); }
-    .paper-doi { font-family:'JetBrains Mono',monospace; font-size:0.75rem; color:var(--slate); }
-    .paper-doi a { color:var(--teal); text-decoration:none; }
-    .paper-doi a:hover { text-decoration:underline; }
+    .paper-card { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 12px; padding: 1.75rem; box-shadow: var(--shadow); }
+    .paper-venue { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--accent); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.6rem; }
+    .paper-title { font-family: 'Fraunces', serif; font-size: 1.25rem; font-weight: 600; color: var(--ink); margin-bottom: 0.5rem; line-height: 1.35; }
+    .paper-authors { font-size: 0.88rem; color: var(--ink-2); margin-bottom: 0.75rem; }
+    .paper-authors strong { color: var(--ink); }
+    .paper-doi { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--muted); }
+    .paper-doi a { color: var(--accent); text-decoration: none; }
+    .paper-doi a:hover { text-decoration: underline; }
+    .paper-note { margin-top: 1rem; font-size: 0.85rem; color: var(--muted); }
 
     /* CONTACT */
-    #contact { border-top:1px solid var(--border); text-align:center; }
-    .contact-inner { max-width:560px; margin:0 auto; }
-    .contact-title { font-family:'Space Grotesk',sans-serif; font-size:clamp(1.75rem,3vw,2.5rem); font-weight:700; letter-spacing:-0.02em; margin-bottom:1rem; }
-    .contact-desc { color:var(--slate2); margin-bottom:2rem; font-size:1rem; line-height:1.7; }
-    .contact-links { display:flex; justify-content:center; gap:1rem; flex-wrap:wrap; }
-    .contact-link { display:flex; align-items:center; gap:8px; padding:0.65rem 1.25rem; border:1px solid var(--border); border-radius:6px; color:var(--slate2); text-decoration:none; font-size:0.85rem; font-weight:500; transition:border-color 0.2s, color 0.2s; }
-    .contact-link:hover { border-color:var(--teal); color:var(--teal); }
+    #contact { text-align: center; }
+    .contact-inner { max-width: 600px; margin: 0 auto; }
+    .contact-title { font-family: 'Fraunces', serif; font-size: clamp(2rem, 3.4vw, 2.8rem); font-weight: 600; letter-spacing: -0.015em; margin-bottom: 1rem; line-height: 1.15; }
+    .contact-desc { color: var(--ink-2); margin-bottom: 2rem; font-size: 1rem; line-height: 1.7; }
+    .contact-links { display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap; }
+    .contact-link { display: flex; align-items: center; gap: 8px; padding: 0.65rem 1.25rem; background: var(--card); border: 1px solid var(--border); border-radius: 999px; color: var(--ink-2); text-decoration: none; font-size: 0.88rem; font-weight: 500; transition: border-color .2s, color .2s; }
+    .contact-link:hover { border-color: var(--accent); color: var(--accent); }
 
-    footer { text-align:center; padding:2rem; color:var(--slate); font-size:0.78rem; border-top:1px solid var(--border); font-family:'JetBrains Mono',monospace; }
+    footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.8rem; border-top: 1px solid var(--border); }
+
+    /* EMAIL CHOOSER */
+    #mail-dialog { margin: auto; border: none; padding: 0; background: transparent; max-width: calc(100vw - 2rem); }
+    #mail-dialog::backdrop { background: rgba(43,33,27,.35); backdrop-filter: blur(3px); }
+    .mail-box { position: relative; width: 400px; max-width: 100%; background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 1.75rem; box-shadow: 0 20px 50px rgba(43,33,27,.18); }
+    .mail-close { position: absolute; top: 0.9rem; right: 1rem; background: none; border: none; font-size: 1.5rem; line-height: 1; color: var(--muted); cursor: pointer; }
+    .mail-close:hover { color: var(--ink); }
+    .mail-title { font-family: 'Fraunces', serif; font-size: 1.5rem; font-weight: 600; color: var(--ink); margin-bottom: 0.35rem; }
+    .mail-sub { font-size: 0.88rem; color: var(--ink-2); margin-bottom: 1.25rem; }
+    .mail-options { display: grid; gap: 0.6rem; }
+    .mail-opt { display: flex; align-items: center; gap: 0.75rem; width: 100%; padding: 0.75rem 1rem; background: var(--bg); border: 1px solid var(--border); border-radius: 12px; color: var(--ink); font: 500 0.92rem 'Inter', sans-serif; text-decoration: none; cursor: pointer; text-align: left; transition: border-color .2s, background .2s; }
+    .mail-opt:hover { border-color: var(--accent); background: var(--accent-bg); }
+    .mail-ico { width: 28px; height: 28px; border-radius: 8px; background: var(--card); border: 1px solid var(--border); display: grid; place-items: center; font-weight: 700; font-size: 0.85rem; color: var(--accent); flex-shrink: 0; }
+    .mail-addr { margin-top: 1rem; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--muted); user-select: all; }
 
     /* FADE IN */
-    .fade-in { opacity:0; transform:translateY(18px); transition:opacity 0.6s ease, transform 0.6s ease; }
-    .fade-in.visible { opacity:1; transform:translateY(0); }
+    .fade-in { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+    .fade-in.visible { opacity: 1; transform: none; }
 
     /* RESPONSIVE */
-    @media (max-width:768px) {
-      nav { padding:1rem; }
-      .nav-links { gap:1.25rem; }
-      .nav-links li:nth-child(n+4) { display:none; }
-      .exp-skills-grid { grid-template-columns:1fr; gap:2.5rem; }
+    @media (max-width: 900px) {
+      .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .exp-skills-grid { grid-template-columns: 1fr; gap: 2.5rem; }
     }
-    @media (max-width:480px) {
-      .nav-links { display:none; }
-      .hero-stats { gap:1.5rem; }
+    @media (max-width: 768px) {
+      nav { padding: 0.85rem 1rem; }
+      .nav-links { gap: 1.1rem; }
+      .nav-links li:nth-child(n+4) { display: none; }
+      .section-wrap { padding: 4rem 1rem; }
+      .hero-inner { padding: 0 1rem; }
     }
-    @media (prefers-reduced-motion:reduce) {
-      .fade-in { opacity:1; transform:none; transition:none; }
-      .typed { animation:none; }
+    @media (max-width: 520px) {
+      .nav-links { display: none; }
+      .hero-stats { gap: 0.75rem; }
+      .stat-num { font-size: 1.55rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .fade-in { opacity: 1; transform: none; transition: none; }
+      .hero-role .typed { animation: none; }
+      .project-card:hover, .achieve-card:hover, .btn-primary:hover, .btn-outline:hover { transform: none; }
     }
   </style>
 </head>
 <body>
 
 <!-- NAV -->
-<nav>
-  <span class="nav-logo">MA.</span>
+<nav aria-label="Main">
+  <a href="#hero" class="nav-logo">MA.</a>
   <ul class="nav-links">
     <li><a href="#recognition">Recognition</a></li>
     <li><a href="#experience">Experience</a></li>
@@ -161,83 +190,85 @@
     <li><a href="#research">Research</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
-  <a href="mailto:muhammadahmed12072@gmail.com" class="btn-primary" style="padding:0.5rem 1.25rem;font-size:0.8rem;">Hire Me</a>
+  <a href="mailto:muhammadahmed12072@gmail.com" data-mail="hire" class="btn-primary" style="padding:0.5rem 1.2rem;font-size:0.82rem;box-shadow:none;">Hire Me</a>
 </nav>
 
-<!-- HERO / ABOUT -->
+<main>
+
+<!-- HERO -->
 <section id="hero">
-  <div class="hero-glow"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-glow two" aria-hidden="true"></div>
   <div class="hero-inner">
-    <div class="hero-eyebrow">Open for Oppurtunities . KSA . USA . UAE</div>
-    <h1 class="hero-name">Muhammad<br>Ahmed</h1>
-    <div class="hero-role"><span id="typed-text" class="typed"></span></div>
+    <div class="hero-eyebrow"><span class="dot" aria-hidden="true"></span>Open to opportunities · KSA · USA · UAE</div>
+    <h1 class="hero-name">Muhammad<br />Ahmed</h1>
+    <div class="hero-role" aria-label="Agentic AI Engineer"><span id="typed-text" class="typed" aria-hidden="true"></span></div>
 
     <p class="hero-bio">
-      AI Engineer based in <strong>Karachi, Pakistan</strong> — building agentic systems,
-      vision-language models, and production AI tools for clients in
-      <strong>UAE, KSA, and the US</strong>. Published researcher.
-      Internationally recognised founder. Currently working at
-      <strong>Aga Khan University</strong> and <strong>FAST-NUCES</strong>.
+      Agentic AI Engineer based in <strong>Karachi, Pakistan</strong>, shipping voice AI agents,
+      computer vision systems, and multimodal LLM products for clients in
+      <strong>UAE, KSA, and the US</strong>. Published researcher and internationally
+      recognised founder. Currently a Research Assistant at <strong>FAST-NUCES</strong>.
     </p>
 
     <div class="hero-ctas">
       <a href="#projects" class="btn-primary">View Projects</a>
-      <a href="https://github.com/MuhammadAhmed3092" target="_blank" class="btn-outline">GitHub ↗</a>
-      <a href="https://www.linkedin.com/in/muhammadahmed-ai7" target="_blank" class="btn-outline">LinkedIn ↗</a>
+      <a href="https://github.com/MuhammadAhmed3092" target="_blank" rel="noopener" class="btn-outline">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/muhammadahmed-ai7" target="_blank" rel="noopener" class="btn-outline">LinkedIn ↗</a>
     </div>
 
     <div class="hero-stats">
       <div class="stat-item">
         <div class="stat-num">5+</div>
-        <div class="stat-label">Production AI systems deployed</div>
+        <div class="stat-label">Production AI systems shipped</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num">1 (3 more underway)</div>
+        <div class="stat-num">1 <small>+3 underway</small></div>
         <div class="stat-label">Peer-reviewed publication · MDPI 2026</div>
       </div>
       <div class="stat-item">
         <div class="stat-num">Top 5</div>
-        <div class="stat-label">Global · IEEE YESIST12 · Kuala Lumpur . Srilanka</div>
+        <div class="stat-label">Global · IEEE YESIST12 · Kuala Lumpur</div>
       </div>
       <div class="stat-item">
         <div class="stat-num">3+</div>
-        <div class="stat-label">Years in applied AI R&D</div>
+        <div class="stat-label">Years in applied AI R&amp;D</div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- RECOGNITION -->
-<section id="recognition">
+<section id="recognition" class="band">
   <div class="section-wrap">
     <div class="fade-in">
-      <div class="section-eyebrow">// recognition</div>
-      <div class="section-title">Milestones.</div>
+      <div class="section-eyebrow">Recognition</div>
+      <h2 class="section-title">Milestones.</h2>
     </div>
     <div class="achieve-grid">
       <div class="achieve-card fade-in">
-        <div class="achieve-icon">🏆</div>
+        <div class="achieve-icon" aria-hidden="true">🏆</div>
         <div>
           <div class="achieve-title">IEEE YESIST12 · Global Top 5</div>
-          <div class="achieve-desc">EarthRenewal.AI ranked in the global top 5 at the IEEE YESIST 2025 &amp; Scientists international competition in Kuala Lumpur, Malaysia.</div>
+          <div class="achieve-desc">EarthRenewal.AI ranked in the global top 5 at the IEEE YESIST12 international competition in Kuala Lumpur, Malaysia.</div>
         </div>
       </div>
       <div class="achieve-card fade-in">
-        <div class="achieve-icon">🌏</div>
+        <div class="achieve-icon" aria-hidden="true">🌏</div>
         <div>
-          <div class="achieve-title">International Recognition · Taipei</div>
-          <div class="achieve-desc">Represented Pakistan at an international technology summit in Taipei, Taiwan — recognised for innovation in robotic AI systems.</div>
+          <div class="achieve-title">Startup pitching wins · Malaysia, Taiwan, KSA</div>
+          <div class="achieve-desc">Won multiple national and international pitching competitions, and represented Pakistan at an international technology summit in Taipei.</div>
         </div>
       </div>
       <div class="achieve-card fade-in">
-        <div class="achieve-icon">📄</div>
+        <div class="achieve-icon" aria-hidden="true">📄</div>
         <div>
           <div class="achieve-title">MDPI AgriEngineering · 2026</div>
-          <div class="achieve-desc">Peer-reviewed publication on agentic AI frameworks for smart agriculture. DOI: 10.3390/agriengineering8010008</div>
+          <div class="achieve-desc">Peer-reviewed publication on agentic AI frameworks for smart agriculture.</div>
         </div>
       </div>
       <div class="achieve-card fade-in">
-        <div class="achieve-icon">🎓</div>
+        <div class="achieve-icon" aria-hidden="true">🎓</div>
         <div>
           <div class="achieve-title">B.S. Artificial Intelligence · FAST-NUCES</div>
           <div class="achieve-desc">Graduated July 2025. Coursework in Generative AI, Deep Learning, Computer Vision, NLP, and Data Science.</div>
@@ -251,197 +282,204 @@
 <section id="experience">
   <div class="section-wrap">
     <div class="fade-in">
-      <div class="section-eyebrow">// experience &amp; skills</div>
-      <div class="section-title">Where I've worked.</div>
+      <div class="section-eyebrow">Experience &amp; skills</div>
+      <h2 class="section-title">Where I've worked.</h2>
     </div>
 
     <div class="exp-skills-grid">
-
-      <!-- Left: Experience timeline -->
       <div class="exp-list">
-
         <div class="exp-item fade-in">
           <div class="exp-header">
-            <div class="exp-role"><span class="exp-dot"></span>AI Engineer (Part-Time)</div>
-            <div class="exp-duration">Mar 2026 – Present</div>
-          </div>
-          <div class="exp-company">Aga Khan University (AKU)</div>
-          <div class="exp-time">~3 months · Karachi, Pakistan</div>
-          <div class="exp-desc">Working on a confidential clinical AI project involving deep learning and 3D computer vision — developing an end-to-end pipeline integrating advanced segmentation models with immersive visualisation platforms.</div>
-        </div>
-
-        <div class="exp-item fade-in">
-          <div class="exp-header">
-            <div class="exp-role"><span class="exp-dot"></span>Research Assistant</div>
+            <div class="exp-role">Research Assistant</div>
             <div class="exp-duration">Apr 2026 – Present</div>
           </div>
-          <div class="exp-company">FRGS Grant · FAST-NUCES</div>
-          <div class="exp-time">~2 months · Karachi, Pakistan</div>
-          <div class="exp-desc">Collaborating on funded AI research — literature review, model implementation, experimentation, and paper writing under a FAST-NUCES Faculty Research Support Grant.</div>
+          <div class="exp-company">FRGS Grant · FAST-NUCES · Karachi</div>
+          <div class="exp-desc">Funded AI research under a FAST-NUCES Faculty Research Support Grant, covering the full lifecycle: literature review, model implementation, experimentation, and paper writing.</div>
         </div>
 
         <div class="exp-item fade-in">
           <div class="exp-header">
-            <div class="exp-role"><span class="exp-dot"></span>AI Engineer (Full-Time)</div>
+            <div class="exp-role">AI Engineer (Part-Time)</div>
+            <div class="exp-duration">Mar 2026 – Aug 2026</div>
+          </div>
+          <div class="exp-company">Aga Khan University (AKU) · Karachi</div>
+          <div class="exp-desc">R&amp;D in 3D medical image segmentation and mesh generation for clinical visualisation, building an end-to-end agentic pipeline that integrates deep learning segmentation for surgical planning and medical education.</div>
+        </div>
+
+        <div class="exp-item fade-in">
+          <div class="exp-header">
+            <div class="exp-role">AI Engineer (Full-Time)</div>
             <div class="exp-duration">Dec 2024 – Mar 2026</div>
           </div>
-          <div class="exp-company">Zettamight</div>
-          <div class="exp-time">1 yr 4 months · Karachi, Pakistan</div>
-          <div class="exp-desc">Applied R&amp;D in computer vision, NLP, and agentic AI — transitioning research prototypes into scalable production systems. Designed multimodal AI assistants integrating vision, language, and speech.</div>
+          <div class="exp-company">Zettamight · Karachi</div>
+          <div class="exp-desc">Computer vision, NLP, and agentic AI systems, taking research prototypes into scalable production systems. Designed multimodal AI assistants integrating vision, language, and speech.</div>
         </div>
 
         <div class="exp-item fade-in">
           <div class="exp-header">
-            <div class="exp-role"><span class="exp-dot"></span>Co-Founder &amp; AI Lead</div>
+            <div class="exp-role">Co-Founder &amp; AI Lead</div>
             <div class="exp-duration">2022 – 2025</div>
           </div>
-          <div class="exp-company">EarthRenewal.AI</div>
-          <div class="exp-time">3 years · Pakistan (Nationwide)</div>
-          <div class="exp-desc">Founded and built a robotic AI startup for precision agriculture. Launched nationwide. Recognised as Global Top 5 at IEEE YESIST12 in Kuala Lumpur and at an international summit in Taipei.</div>
+          <div class="exp-company">EarthRenewal.AI · Pakistan (Nationwide)</div>
+          <div class="exp-desc">Founded and built a robotic AI startup for precision agriculture, launched nationwide. Recognised as Global Top 5 at IEEE YESIST12 and at international pitching competitions.</div>
         </div>
-
       </div>
 
-      <!-- Right: Skills -->
       <div class="skills-col fade-in">
         <div>
-          <div class="skill-group-label">AI / ML</div>
+          <div class="skill-group-label">Agentic &amp; LLM</div>
           <div class="skill-tags">
-            <span class="skill-tag">LangGraph</span>
-            <span class="skill-tag">LangChain</span>
-            <span class="skill-tag">Groq</span>
-            <span class="skill-tag">PyTorch</span>
-            <span class="skill-tag">Hugging Face</span>
-            <span class="skill-tag">Vision LLMs</span>
-            <span class="skill-tag">RAG</span>
-            <span class="skill-tag">Agentic AI</span>
-            <span class="skill-tag">Prompt Engineering</span>
-            <span class="skill-tag">Quantization</span>
+            <span class="skill-tag">LangGraph</span><span class="skill-tag">LangChain</span><span class="skill-tag">Tool Calling</span>
+            <span class="skill-tag">Multi-LLM Routing</span><span class="skill-tag">LLM Evaluation</span><span class="skill-tag">RAG</span>
+            <span class="skill-tag">Groq</span><span class="skill-tag">Gemini</span><span class="skill-tag">Prompt Engineering</span>
+          </div>
+        </div>
+        <div>
+          <div class="skill-group-label">Voice AI</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Speech-to-Text</span><span class="skill-tag">Text-to-Speech</span><span class="skill-tag">ElevenLabs</span>
+            <span class="skill-tag">Kokoro</span><span class="skill-tag">Real-time Voice Agents</span>
           </div>
         </div>
         <div>
           <div class="skill-group-label">Computer Vision</div>
           <div class="skill-tags">
-            <span class="skill-tag">3D Segmentation</span>
-            <span class="skill-tag">Object Detection</span>
-            <span class="skill-tag">Multimodal LLMs</span>
-            <span class="skill-tag">PyMuPDF</span>
-            <span class="skill-tag">OCR</span>
+            <span class="skill-tag">YOLO</span><span class="skill-tag">InsightFace / AdaFace</span><span class="skill-tag">3D Segmentation</span>
+            <span class="skill-tag">Object Detection</span><span class="skill-tag">Vision LLMs</span><span class="skill-tag">OCR</span>
+            <span class="skill-tag">ONNX Runtime</span><span class="skill-tag">PyTorch</span><span class="skill-tag">Hugging Face</span>
           </div>
         </div>
         <div>
-          <div class="skill-group-label">Engineering</div>
+          <div class="skill-group-label">Engineering &amp; Cloud</div>
           <div class="skill-tags">
-            <span class="skill-tag">FastAPI</span>
-            <span class="skill-tag">React</span>
-            <span class="skill-tag">Docker</span>
-            <span class="skill-tag">SQLite</span>
-            <span class="skill-tag">ChromaDB</span>
-            <span class="skill-tag">SSE Streaming</span>
-            <span class="skill-tag">Python</span>
-            <span class="skill-tag">REST APIs</span>
-          </div>
-        </div>
-        <div>
-          <div class="skill-group-label">Deployment</div>
-          <div class="skill-tags">
-            <span class="skill-tag">HuggingFace Spaces</span>
-            <span class="skill-tag">Vercel</span>
-            <span class="skill-tag">Render</span>
-            <span class="skill-tag">GitHub Pages</span>
-            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Python</span><span class="skill-tag">TypeScript</span><span class="skill-tag">FastAPI</span>
+            <span class="skill-tag">Next.js</span><span class="skill-tag">React</span><span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">Supabase</span><span class="skill-tag">Docker</span><span class="skill-tag">AWS</span>
+            <span class="skill-tag">Vercel</span><span class="skill-tag">REST &amp; SSE</span>
           </div>
         </div>
       </div>
-
     </div>
   </div>
 </section>
 
 <!-- PROJECTS -->
-<section id="projects">
+<section id="projects" class="band">
   <div class="section-wrap">
     <div class="fade-in">
-      <div class="section-eyebrow">// projects</div>
-      <div class="section-title">Built, deployed, and live.</div>
+      <div class="section-eyebrow">Projects</div>
+      <h2 class="section-title">Built, shipped, and in use.</h2>
     </div>
     <div class="projects-grid">
 
-      <div class="project-card featured fade-in">
+      <article class="project-card fade-in">
         <div class="project-top">
-          <div class="project-icon">🧾</div>
-          <div class="project-links">
-            <a href="https://github.com/MuhammadAhmed3092/Invoice-and-Receipt-Intelligence" target="_blank" class="project-link">GitHub ↗</a>
-            <a href="https://muhammadahmed12072-invoice-and-receipt-intelligence.hf.space" target="_blank" class="project-link">Live ↗</a>
-          </div>
+          <div class="project-icon" aria-hidden="true">🐔</div>
+          <span class="project-badge">In production</span>
         </div>
-        <div class="project-name">Invoice &amp; Receipt Intelligence</div>
-        <div class="project-desc">Vision AI system that processes bulk invoices and receipts — any format, PDF or scanned image. Extracts vendor, line items, and totals with math verification and a confidence score. Auto-approves high-confidence invoices, flags anomalies. Exports to Excel, CSV, or JSON.</div>
+        <h3 class="project-name">AI Poultry Monitoring &amp; Farm Management</h3>
+        <p class="project-desc">Production farm-management platform on AWS: workers and attendance, batch lifecycle, and feed/FCR tracking with role-based access and English/Urdu/Sindhi support. Its vision core raises real-time dead-bird alarms from bird posture and marks CCTV face-recognition attendance.</p>
         <div class="project-tags">
-          <span class="project-tag">Groq Vision</span>
-          <span class="project-tag">llama-4-scout</span>
-          <span class="project-tag">FastAPI</span>
-          <span class="project-tag">PyMuPDF</span>
-          <span class="project-tag">OCR</span>
-          <span class="project-tag">SQLite</span>
-          <span class="project-tag">React</span>
+          <span class="project-tag">YOLO11</span><span class="project-tag">InsightFace + AdaFace</span><span class="project-tag">FastAPI</span>
+          <span class="project-tag">PostgreSQL</span><span class="project-tag">React + Android</span><span class="project-tag">AWS</span>
+        </div>
+        <div class="project-market">↳ Pakistan · KSA · Poultry farming</div>
+      </article>
+
+      <article class="project-card fade-in">
+        <div class="project-top">
+          <div class="project-icon" aria-hidden="true">🍔</div>
+          <span class="project-badge">Shipped</span>
+        </div>
+        <h3 class="project-name">Burger Shot: Real-Time Voice Ordering Agent</h3>
+        <p class="project-desc">Voice agent that takes restaurant orders end to end, from recommendations and order edits to checkout. It runs a custom tool-calling loop over 9 tools and feeds a live kitchen dashboard. A rate-limit-aware multi-LLM router cut LLM calls per turn by 47%, validated by a 24-scenario eval suite.</p>
+        <div class="project-tags">
+          <span class="project-tag">Next.js</span><span class="project-tag">Groq</span><span class="project-tag">Tool Calling</span>
+          <span class="project-tag">Supabase Realtime</span><span class="project-tag">ElevenLabs</span><span class="project-tag">Evals</span>
+        </div>
+        <div class="project-market">↳ Restaurants · Voice AI</div>
+      </article>
+
+      <article class="project-card fade-in">
+        <div class="project-top">
+          <div class="project-icon" aria-hidden="true">🧾</div>
+          <span class="project-badge">Shipped</span>
+        </div>
+        <h3 class="project-name">Invoice &amp; Receipt Intelligence</h3>
+        <p class="project-desc">Vision AI system that processes bulk invoices and receipts in any format, PDF or scanned image. It extracts vendor, line items, and totals with math verification and a confidence score, auto-approves high-confidence invoices, flags anomalies, and exports to Excel, CSV, or JSON.</p>
+        <div class="project-tags">
+          <span class="project-tag">Groq Vision</span><span class="project-tag">llama-4-scout</span><span class="project-tag">FastAPI</span>
+          <span class="project-tag">PyMuPDF</span><span class="project-tag">OCR</span><span class="project-tag">React</span>
         </div>
         <div class="project-market">↳ UAE · KSA · US · SME Accounting</div>
-      </div>
+      </article>
 
-      <div class="project-card featured fade-in">
+      <article class="project-card fade-in">
         <div class="project-top">
-          <div class="project-icon">🧠</div>
-          <div class="project-links">
-            <a href="https://github.com/MuhammadAhmed3092/Multi-Agent-Research-Assistant" target="_blank" class="project-link">GitHub ↗</a>
-            <a href="https://multi-agent-research-assistant-indol.vercel.app" target="_blank" class="project-link">Live ↗</a>
-          </div>
+          <div class="project-icon" aria-hidden="true">🚚</div>
+          <span class="project-badge">Shipped</span>
         </div>
-        <div class="project-name">Multi-Agent Research Assistant</div>
-        <div class="project-desc">LangGraph-powered multi-agent system where specialist sub-agents collaborate on deep research — web search, PDF analysis, code execution, and synthesis. Streams live agent progress. Includes per-user quota limiting and full SQLite audit logs.</div>
+        <h3 class="project-name">Rutab: Transportation Monitoring &amp; ERP</h3>
+        <p class="project-desc">AI-based transportation monitoring and ERP application that brings fleet tracking and transport operations into one system.</p>
         <div class="project-tags">
-          <span class="project-tag">LangGraph</span>
-          <span class="project-tag">Groq</span>
-          <span class="project-tag">DuckDuckGo</span>
-          <span class="project-tag">ChromaDB</span>
-          <span class="project-tag">FastAPI SSE</span>
-          <span class="project-tag">React</span>
+          <span class="project-tag">ERP</span><span class="project-tag">Fleet Monitoring</span><span class="project-tag">AI</span>
         </div>
-        <div class="project-market">↳ Research · Knowledge Work · Automation</div>
-      </div>
+        <div class="project-market">↳ Logistics · Transport Operations</div>
+      </article>
 
-      <div class="project-card fade-in">
+      <article class="project-card fade-in">
         <div class="project-top">
-          <div class="project-icon">🌱</div>
-          <div class="project-links"></div>
+          <div class="project-icon" aria-hidden="true">📒</div>
+          <span class="project-badge">Shipped</span>
         </div>
-        <div class="project-name">EarthRenewal.AI</div>
-        <div class="project-desc">Robotic multi-agent soil and crop monitoring system deployed on an autonomous vehicle. Fuses computer vision, deep learning plant classification, and environmental sensors to analyse soil-plant health at scale. Launched nationwide in Pakistan.</div>
+        <h3 class="project-name">Hisaab: Driver Ledger &amp; Accountability</h3>
+        <p class="project-desc">Driver ledger monitoring and accountability app that keeps each driver's transactions recorded and auditable.</p>
         <div class="project-tags">
-          <span class="project-tag">Computer Vision</span>
-          <span class="project-tag">Multi-agent</span>
-          <span class="project-tag">PyTorch</span>
-          <span class="project-tag">Sensor Fusion</span>
-          <span class="project-tag">Robotics</span>
+          <span class="project-tag">Ledger</span><span class="project-tag">Accountability</span><span class="project-tag">Driver Management</span>
+        </div>
+        <div class="project-market">↳ Logistics · Fleet Finance</div>
+      </article>
+
+      <article class="project-card fade-in">
+        <div class="project-top">
+          <div class="project-icon" aria-hidden="true">🧠</div>
+          <span class="project-badge">Shipped</span>
+        </div>
+        <h3 class="project-name">Multi-Agent Research Assistant</h3>
+        <p class="project-desc">LangGraph multi-agent system where specialist sub-agents collaborate on deep research: web search, PDF analysis, code execution, and synthesis. It streams live agent progress, with per-user quota limiting and full audit logs.</p>
+        <div class="project-tags">
+          <span class="project-tag">LangGraph</span><span class="project-tag">Groq</span><span class="project-tag">ChromaDB</span>
+          <span class="project-tag">FastAPI SSE</span><span class="project-tag">React</span>
+        </div>
+        <div class="project-market">↳ Research · Knowledge Work</div>
+      </article>
+
+      <article class="project-card fade-in">
+        <div class="project-top">
+          <div class="project-icon" aria-hidden="true">🌱</div>
+          <span class="project-badge">Launched nationwide</span>
+        </div>
+        <h3 class="project-name">EarthRenewal.AI</h3>
+        <p class="project-desc">Robotic multi-agent soil and crop monitoring on an autonomous vehicle. It fuses multi-class plant classification and detection with environmental sensor data to analyse soil and plant health at scale.</p>
+        <div class="project-tags">
+          <span class="project-tag">Computer Vision</span><span class="project-tag">Multi-agent</span><span class="project-tag">PyTorch</span>
+          <span class="project-tag">Sensor Fusion</span><span class="project-tag">Robotics</span>
         </div>
         <div class="project-market">↳ AgriTech · IEEE Global Top 5</div>
-      </div>
+      </article>
 
-      <div class="project-card fade-in">
+      <article class="project-card fade-in">
         <div class="project-top">
-          <div class="project-icon">🏥</div>
-          <div class="project-links"></div>
+          <div class="project-icon" aria-hidden="true">🏥</div>
+          <span class="project-badge wip">Confidential</span>
         </div>
-        <div class="project-name">Clinical AI · Confidential</div>
-        <div class="project-desc">Deep learning pipeline for 3D medical image analysis — integrating advanced segmentation models with immersive visualisation platforms for clinical use. Ongoing at Aga Khan University.</div>
+        <h3 class="project-name">Clinical AI · Aga Khan University</h3>
+        <p class="project-desc">Deep learning pipeline for 3D medical image analysis, integrating segmentation models with immersive visualisation for surgical planning and medical education.</p>
         <div class="project-tags">
-          <span class="project-tag">3D Segmentation</span>
-          <span class="project-tag">PyTorch</span>
-          <span class="project-tag">Medical AI</span>
-          <span class="project-tag">Computer Vision</span>
+          <span class="project-tag">3D Segmentation</span><span class="project-tag">PyTorch</span><span class="project-tag">Medical AI</span>
         </div>
         <div class="project-market">↳ Healthcare · AKU R&amp;D</div>
-      </div>
+      </article>
 
     </div>
   </div>
@@ -451,52 +489,181 @@
 <section id="research">
   <div class="section-wrap">
     <div class="fade-in">
-      <div class="section-eyebrow">// research</div>
-      <div class="section-title">Peer-reviewed work.</div>
+      <div class="section-eyebrow">Research</div>
+      <h2 class="section-title">Peer-reviewed work.</h2>
     </div>
-    <div class="fade-in">
-      <div class="paper-card">
-        <div class="paper-venue">MDPI AgriEngineering · 2026 · Peer-reviewed</div>
-        <div class="paper-title">Agentic AI Framework to Automate Traditional Farming for Smart Agriculture</div>
-        <div class="paper-authors">M. Murad, <strong>M. Ahmed</strong>, N. Ul Din, M. F. Shahid, S. Siddiqui, M. H. Tanveer, R. C. Voicu</div>
-        <div class="paper-doi">DOI: <a href="https://doi.org/10.3390/agriengineering8010008" target="_blank">10.3390/agriengineering8010008</a></div>
-      </div>
+    <div class="paper-card fade-in">
+      <div class="paper-venue">MDPI AgriEngineering · 2026 · Peer-reviewed</div>
+      <div class="paper-title">Agentic AI Framework to Automate Traditional Farming for Smart Agriculture</div>
+      <div class="paper-authors">M. Murad, <strong>M. Ahmed</strong>, N. Ul Din, M. F. Shahid, S. Siddiqui, M. H. Tanveer, R. C. Voicu</div>
+      <div class="paper-doi">DOI: <a href="https://doi.org/10.3390/agriengineering8010008" target="_blank" rel="noopener">10.3390/agriengineering8010008</a></div>
+      <p class="paper-note">Three more papers are underway.</p>
     </div>
   </div>
 </section>
 
 <!-- CONTACT -->
-<section id="contact">
+<section id="contact" class="band">
   <div class="section-wrap">
     <div class="contact-inner fade-in">
-      <div class="section-eyebrow" style="text-align:center;margin-bottom:1rem;">// contact</div>
-      <h2 class="contact-title">Let's build<br>something together.</h2>
-      <p class="contact-desc">Open to freelance projects in agentic AI, document intelligence, computer vision, and LLM integration. Targeting clients in UAE, KSA, and the US.</p>
+      <div class="section-eyebrow">Contact</div>
+      <h2 class="contact-title">Let's build<br />something together.</h2>
+      <p class="contact-desc">Open to roles and freelance projects in agentic AI, voice agents, computer vision, and LLM integration. Working with clients in UAE, KSA, and the US.</p>
       <div class="contact-links">
-        <a href="mailto:muhammadahmed12072@gmail.com" class="contact-link">✉ Email</a>
-        <a href="https://github.com/MuhammadAhmed3092" target="_blank" class="contact-link">GitHub ↗</a>
-        <a href="https://www.linkedin.com/in/muhammadahmed-ai7" target="_blank" class="contact-link">LinkedIn ↗</a>
-        <a href="https://huggingface.co/MuhammadAhmed12072" target="_blank" class="contact-link">HuggingFace ↗</a>
+        <a href="mailto:muhammadahmed12072@gmail.com" data-mail="hire" class="contact-link" style="background:var(--accent);border-color:var(--accent);color:#fff;">💼 Hire Me</a>
+        <a href="mailto:muhammadahmed12072@gmail.com" data-mail="contact" class="contact-link">✉ Email</a>
+        <a href="https://github.com/MuhammadAhmed3092" target="_blank" rel="noopener" class="contact-link">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/muhammadahmed-ai7" target="_blank" rel="noopener" class="contact-link">LinkedIn ↗</a>
+        <a href="https://huggingface.co/MuhammadAhmed12072" target="_blank" rel="noopener" class="contact-link">Hugging Face ↗</a>
       </div>
     </div>
   </div>
 </section>
 
-<footer>Built by Muhammad Ahmed</footer>
+</main>
+
+<footer>© <span id="year"></span> Muhammad Ahmed</footer>
+
+<!-- Email chooser: plain mailto links fail silently for anyone without a desktop mail app. -->
+<dialog id="mail-dialog" aria-labelledby="mail-title">
+  <form method="dialog" class="mail-box">
+    <button class="mail-close" value="close" aria-label="Close">×</button>
+    <div class="section-eyebrow" id="mail-kind">Hire me</div>
+    <h2 class="mail-title" id="mail-title">Send me an email</h2>
+    <p class="mail-sub">A short template is filled in for you. Edit the [brackets] and send.</p>
+    <div class="mail-options">
+      <a id="mail-gmail" class="mail-opt" target="_blank" rel="noopener">
+        <span class="mail-ico" aria-hidden="true">G</span> Open in Gmail
+      </a>
+      <a id="mail-outlook" class="mail-opt" target="_blank" rel="noopener">
+        <span class="mail-ico" aria-hidden="true">O</span> Open in Outlook
+      </a>
+      <a id="mail-app" class="mail-opt">
+        <span class="mail-ico" aria-hidden="true">✉</span> Use my email app
+      </a>
+      <button type="button" id="mail-copy" class="mail-opt">
+        <span class="mail-ico" aria-hidden="true">⧉</span> <span id="mail-copy-label">Copy email address</span>
+      </button>
+    </div>
+    <p class="mail-addr">muhammadahmed12072@gmail.com</p>
+  </form>
+</dialog>
 
 <script>
-  const roles = ["AI Engineer","Agentic Systems Builder","Published Researcher","Computer Vision Engineer","LLM Integration Specialist","IEEE Global Top 5 Finalist"];
-  let rIdx=0,cIdx=0,del=false;
-  const el=document.getElementById("typed-text");
-  function type(){
-    const cur=roles[rIdx];
-    if(!del){el.textContent=cur.slice(0,++cIdx);if(cIdx===cur.length){del=true;setTimeout(type,2000);return;}}
-    else{el.textContent=cur.slice(0,--cIdx);if(cIdx===0){del=false;rIdx=(rIdx+1)%roles.length;}}
-    setTimeout(type,del?40:80);
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Typed role line (static text when the visitor prefers reduced motion).
+  const roles = ["Agentic AI Engineer", "Voice AI Agent Builder", "Computer Vision Engineer", "Published Researcher", "IEEE Global Top 5 Finalist"];
+  const el = document.getElementById("typed-text");
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    el.textContent = roles[0];
+  } else {
+    let r = 0, c = 0, del = false;
+    (function type() {
+      const cur = roles[r];
+      if (!del) {
+        el.textContent = cur.slice(0, ++c);
+        if (c === cur.length) { del = true; return setTimeout(type, 2000); }
+      } else {
+        el.textContent = cur.slice(0, --c);
+        if (c === 0) { del = false; r = (r + 1) % roles.length; }
+      }
+      setTimeout(type, del ? 40 : 80);
+    })();
   }
-  type();
-  const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("visible");}),{threshold:0.1});
-  document.querySelectorAll(".fade-in").forEach(e=>obs.observe(e));
+
+  // ---------------------------------------------------------------------------
+  // Email: pre-filled templates + a chooser (Gmail / Outlook / mail app / copy),
+  // because a bare mailto: does nothing for visitors without a desktop mail app.
+  // ---------------------------------------------------------------------------
+  const EMAIL = "muhammadahmed12072@gmail.com";
+  const TEMPLATES = {
+    hire: {
+      label: "Hire me",
+      title: "Let's talk about a role",
+      subject: "Job opportunity for Muhammad Ahmed: [Role title]",
+      body: [
+        "Hi Muhammad,",
+        "",
+        "I came across your portfolio and would like to discuss a role with you at [Company name].",
+        "",
+        "Role: [Job title]",
+        "Type: [Full-time / Part-time / Contract]",
+        "Location: [Remote / On-site, City, Country]",
+        "What you'd work on: [A few lines about the team, product or project]",
+        "",
+        "Would you be available for a short call this week? Please let me know a time that works for you.",
+        "",
+        "Best regards,",
+        "[Your name]",
+        "[Your title], [Company name]",
+        "[Phone / LinkedIn]",
+      ].join("\n"),
+    },
+    contact: {
+      label: "Project inquiry",
+      title: "Tell me about your project",
+      subject: "Project inquiry: [Project name]",
+      body: [
+        "Hi Muhammad,",
+        "",
+        "I'd like to discuss an AI project with you.",
+        "",
+        "What we want to build: [Short description]",
+        "Area: [Agentic AI / Voice agent / Computer vision / LLM integration / Other]",
+        "Timeline: [e.g. start next month, 6 weeks]",
+        "Budget range: [Optional]",
+        "",
+        "Could we set up a call to talk it through?",
+        "",
+        "Thanks,",
+        "[Your name]",
+        "[Company / Website]",
+      ].join("\n"),
+    },
+  };
+
+  const enc = encodeURIComponent;
+  const links = (t) => ({
+    gmail: `https://mail.google.com/mail/?view=cm&fs=1&to=${enc(EMAIL)}&su=${enc(t.subject)}&body=${enc(t.body)}`,
+    outlook: `https://outlook.live.com/mail/0/deeplink/compose?to=${enc(EMAIL)}&subject=${enc(t.subject)}&body=${enc(t.body)}`,
+    app: `mailto:${EMAIL}?subject=${enc(t.subject)}&body=${enc(t.body)}`,
+  });
+
+  const dialog = document.getElementById("mail-dialog");
+  const copyLabel = document.getElementById("mail-copy-label");
+
+  document.querySelectorAll("[data-mail]").forEach((btn) => {
+    const t = TEMPLATES[btn.dataset.mail] || TEMPLATES.contact;
+    btn.href = links(t).app; // no-JS / no-<dialog> fallback: still a pre-filled mailto
+    btn.addEventListener("click", (e) => {
+      if (typeof dialog.showModal !== "function") return; // very old browser: follow the mailto
+      e.preventDefault();
+      const l = links(t);
+      document.getElementById("mail-kind").textContent = t.label;
+      document.getElementById("mail-title").textContent = t.title;
+      document.getElementById("mail-gmail").href = l.gmail;
+      document.getElementById("mail-outlook").href = l.outlook;
+      document.getElementById("mail-app").href = l.app;
+      copyLabel.textContent = "Copy email address";
+      dialog.showModal();
+    });
+  });
+
+  document.getElementById("mail-copy").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(EMAIL);
+      copyLabel.textContent = "Copied ✓";
+    } catch {
+      copyLabel.textContent = EMAIL; // clipboard blocked: show it to copy by hand
+    }
+  });
+  // Close when clicking the dimmed backdrop.
+  dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
+
+  // Reveal sections on scroll.
+  const obs = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("visible"); obs.unobserve(e.target); } }), { threshold: 0.1 });
+  document.querySelectorAll(".fade-in").forEach((e) => obs.observe(e));
 </script>
 </body>
 </html>
